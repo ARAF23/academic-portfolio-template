@@ -1,10 +1,11 @@
 # Academic Portfolio Template
+
 [![Live Demo](https://img.shields.io/badge/Live-Demo-blue?style=for-the-badge)](https://araf23.github.io/academic-portfolio-template/)
-
 [![Use Template](https://img.shields.io/badge/Use-Template-green?style=for-the-badge)](https://github.com/ARAF23/academic-portfolio-template/generate)
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+
 A customizable static academic and professional portfolio with seven pages, responsive navigation, light/dark themes, project and publication filters, BibTeX downloads, and an email-draft contact form.
+
 
 ## Quick start
 
